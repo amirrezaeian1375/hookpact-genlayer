@@ -1,0 +1,233 @@
+{
+  "evidence_type": "live_genlayer_studio_deployment",
+  "network": {
+    "name": "GenLayer Studio (Studionet)",
+    "chain_id": 61999,
+    "rpc_url": "https://studio.genlayer.com/api",
+    "explorer_base_url": "https://explorer-studio.genlayer.com"
+  },
+  "contract": {
+    "name": "HookPact",
+    "source_path": "contracts/hookpact.py",
+    "source_sha256_lf": "5d6fa943a2df2cc0c4ed7062f8c47716d74b896e8b9b8e585b754bb306928803",
+    "genvm_header": "v0.4.0",
+    "depends": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0",
+    "address": "0x0029d7fae2508Cf7149F404A07f1237C7F197A69",
+    "explorer_contract_url": "https://explorer-studio.genlayer.com/address/0x0029d7fae2508Cf7149F404A07f1237C7F197A69",
+    "deployer_owner": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+    "counterparty_operator": "0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5"
+  },
+  "transactions": [
+    {
+      "step": "deploy",
+      "action": "Deploy HookPact contract",
+      "sender": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+      "tx_hash": "0xa2c1c667136335f15b0485c72f169cf622889b0f826396c5d9dee0000accbe6f",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xa2c1c667136335f15b0485c72f169cf622889b0f826396c5d9dee0000accbe6f",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "propose_pact_1_okta",
+      "action": "propose_pact('okta', 'okta-iam-sync', '0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5', 1500, 20, 1, False)",
+      "sender": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+      "tx_hash": "0xc8dbedf4f295a48652e6611a852ee4c1720ff54813fc0d180551724e2ca4e50c",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xc8dbedf4f295a48652e6611a852ee4c1720ff54813fc0d180551724e2ca4e50c",
+      "return_value": 1,
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "evaluate_pact_1_okta_compliant",
+      "action": "evaluate_pact(1)",
+      "sender": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+      "tx_hash": "0x082a7fcdd04097975fc2b1ada1045560dc2c678c5e1ea52b5c2e788a605fb1cc",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x082a7fcdd04097975fc2b1ada1045560dc2c678c5e1ea52b5c2e788a605fb1cc",
+      "return_value": "COMPLIANT",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "activate_pact_1_operator_countersign",
+      "action": "activate_pact(1)",
+      "sender": "0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5",
+      "tx_hash": "0x746e9ba3a2708f8ff4d2aecea43e94a63f8e886eb6a64a3feeff1305f2112e6d",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x746e9ba3a2708f8ff4d2aecea43e94a63f8e886eb6a64a3feeff1305f2112e6d",
+      "return_value": "ACTIVE",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "propose_pact_2_github",
+      "action": "propose_pact('github', 'gh-audit-relay', '0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5', 1200, 19, 2, False)",
+      "sender": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+      "tx_hash": "0x61d37d0bf729fef740e62b6d85186fcb51d7ebfd3d9c603a77216d29fe3906d1",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x61d37d0bf729fef740e62b6d85186fcb51d7ebfd3d9c603a77216d29fe3906d1",
+      "return_value": 2,
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "evaluate_pact_2_github_rejected",
+      "action": "evaluate_pact(2)",
+      "sender": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+      "tx_hash": "0xc92f760aad3505b193c67438cead7f5530da286ef0117ff8d0d791deb4066fce",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xc92f760aad3505b193c67438cead7f5530da286ef0117ff8d0d791deb4066fce",
+      "return_value": "NO_AUTO_RETRY_UNMITIGATED",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    }
+  ],
+  "verified_onchain_reads": {
+    "protocol_spec": {
+      "contract": "HookPact",
+      "immutable_canonical_sources": true,
+      "max_unclear_streak": 3,
+      "operator_self_sign_allowed": false,
+      "states": [
+        "PROPOSED",
+        "VERIFIED",
+        "ACTIVE",
+        "REJECTED",
+        "DRIFT_SUSPENDED",
+        "HALTED_UNCLEAR",
+        "CANCELLED"
+      ],
+      "supported_platforms": [
+        "github",
+        "okta",
+        "sanity",
+        "slack"
+      ],
+      "user_supplied_urls_allowed": false,
+      "verdicts": [
+        "COMPLIANT",
+        "ACK_DEADLINE_EXCEEDED",
+        "NO_AUTO_RETRY_UNMITIGATED",
+        "RETRY_FLOOR_SHORTFALL",
+        "UNCLEAR"
+      ],
+      "version": "1.0.0",
+      "zero_user_text_in_llm_prompt": true
+    },
+    "list_supported_platforms": {
+      "count": 4,
+      "platforms": {
+        "github": {
+          "docs_url": "https://docs.github.com/en/webhooks/using-webhooks/handling-failed-webhook-deliveries",
+          "platform_id": "github",
+          "platform_name": "GitHub Webhooks"
+        },
+        "okta": {
+          "docs_url": "https://developer.okta.com/docs/concepts/event-hooks/",
+          "platform_id": "okta",
+          "platform_name": "Okta Event Hooks"
+        },
+        "sanity": {
+          "docs_url": "https://www.sanity.io/docs/webhooks",
+          "platform_id": "sanity",
+          "platform_name": "Sanity Webhooks"
+        },
+        "slack": {
+          "docs_url": "https://api.slack.com/apis/events-api",
+          "platform_id": "slack",
+          "platform_name": "Slack Events API"
+        }
+      }
+    },
+    "get_pact_count": 2,
+    "get_verification_count": 2,
+    "pact_1": {
+      "is_pact_verified": true,
+      "is_pact_active": true,
+      "pact": {
+        "ack_budget_ms": 3000,
+        "ack_timeout_seconds": 3,
+        "auto_retry": true,
+        "consumer_tag": "okta-iam-sync",
+        "docs_url": "https://developer.okta.com/docs/concepts/event-hooks/",
+        "effective_ack_ms": 1800,
+        "headroom_pct": 20,
+        "latest_verdict": "COMPLIANT",
+        "latest_verification_id": 1,
+        "max_retries": 1,
+        "operator": "0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5",
+        "owner": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+        "p99_ack_ms": 1500,
+        "pact_id": 1,
+        "platform_id": "okta",
+        "platform_name": "Okta Event Hooks",
+        "replay_worker_enabled": false,
+        "required_retries": 1,
+        "retry_quote": "Okta attempts at most one retry.",
+        "status": "ACTIVE",
+        "timeout_quote": "it enforces a default timeout of three seconds.",
+        "unclear_streak": 0,
+        "verification_count": 1
+      },
+      "verification": {
+        "ack_budget_ms": 3000,
+        "ack_timeout_seconds": 3,
+        "auto_retry": true,
+        "compliant": true,
+        "effective_ack_ms": 1800,
+        "error_kind": "",
+        "extraction_status": "OK",
+        "max_retries": 1,
+        "pact_id": 1,
+        "phase": "INITIAL",
+        "platform_id": "okta",
+        "retry_quote": "Okta attempts at most one retry.",
+        "timeout_quote": "it enforces a default timeout of three seconds.",
+        "verdict": "COMPLIANT",
+        "verification_id": 1
+      }
+    },
+    "pact_2": {
+      "is_pact_verified": false,
+      "is_pact_active": false,
+      "pact": {
+        "ack_budget_ms": 10000,
+        "ack_timeout_seconds": 10,
+        "auto_retry": false,
+        "consumer_tag": "gh-audit-relay",
+        "docs_url": "https://docs.github.com/en/webhooks/using-webhooks/handling-failed-webhook-deliveries",
+        "effective_ack_ms": 1428,
+        "headroom_pct": 19,
+        "latest_verdict": "NO_AUTO_RETRY_UNMITIGATED",
+        "latest_verification_id": 2,
+        "max_retries": 0,
+        "operator": "0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5",
+        "owner": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+        "p99_ack_ms": 1200,
+        "pact_id": 2,
+        "platform_id": "github",
+        "platform_name": "GitHub Webhooks",
+        "replay_worker_enabled": false,
+        "required_retries": 2,
+        "retry_quote": "GitHub does not automatically redeliver failed deliveries.",
+        "status": "REJECTED",
+        "timeout_quote": "For example, if your server is down or takes longer than 10 seconds to respond, GitHub will record the delivery as a failure.",
+        "unclear_streak": 0,
+        "verification_count": 1
+      },
+      "verification": {
+        "ack_budget_ms": 10000,
+        "ack_timeout_seconds": 10,
+        "auto_retry": false,
+        "compliant": false,
+        "effective_ack_ms": 1428,
+        "error_kind": "",
+        "extraction_status": "OK",
+        "max_retries": 0,
+        "pact_id": 2,
+        "phase": "INITIAL",
+        "platform_id": "github",
+        "retry_quote": "GitHub does not automatically redeliver failed deliveries.",
+        "timeout_quote": "For example, if your server is down or takes longer than 10 seconds to respond, GitHub will record the delivery as a failure.",
+        "verdict": "NO_AUTO_RETRY_UNMITIGATED",
+        "verification_id": 2
+      }
+    }
+  }
+}
